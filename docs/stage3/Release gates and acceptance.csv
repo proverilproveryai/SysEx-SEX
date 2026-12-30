@@ -1,0 +1,8 @@
+gate,acceptance,status
+Wire count,49 axes match MCP,checked
+USB,Both plugs reach normal insertion depth,pending test
+DIN,No rotation or panel movement under cable load,pending test
+Seating,"No board flex, rocking or compression of insulation",pending test
+Service,"Unplug J3, release ties, lift DIN and MIDI together",pending test
+Print,"Verify first layer, bridges, pilot sizes and fit coupon",pending
+STL,Owner approval,hold

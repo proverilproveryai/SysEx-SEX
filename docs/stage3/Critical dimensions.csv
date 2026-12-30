@@ -1,0 +1,10 @@
+feature,part mm,limit mm,radial or one-sided margin mm
+USB shell width,10.2,11,0.4
+DIN barrel,18,19.3,0.65
+M3 through,3,3.5,0.25
+RST/BOOT gauge,2.5,3.9,0.7
+Panel X,3.6,3.95,0.35
+Panel Z,33.05,33.4,0.35
+Lid CE5,33.661,35.6,1.939
+Tray P01,,,0.649
+Tray CE1,,,0.742

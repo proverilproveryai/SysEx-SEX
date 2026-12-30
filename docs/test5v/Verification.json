@@ -1,0 +1,516 @@
+{
+  "source": "SysEx-5B2.skp",
+  "printed": false,
+  "sliced": false,
+  "cad": {
+    "Hold-F": 631.0207077136776,
+    "Hold-R": 631.0206638166364,
+    "Tray": 57147.59151275341,
+    "Lid": 27489.947004313788,
+    "DIN-panel": 6974.498154336488,
+    "Clamp-L": 1375.6573390499605,
+    "Clamp-R": 1375.657321017607
+  },
+  "files": [
+    {
+      "file": "A0-frame.stl",
+      "measured_xyz_mm": [
+        23.0,
+        90.0,
+        35.599998474121094
+      ],
+      "expected_xyz_mm": [
+        23,
+        90,
+        35.6
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 168,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 8059.123152473866,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        10,
+        65,
+        0
+      ]
+    },
+    {
+      "file": "A1-lid-04.stl",
+      "measured_xyz_mm": [
+        23.0,
+        90.0,
+        20.0
+      ],
+      "expected_xyz_mm": [
+        23,
+        90,
+        20
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 204,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 5402.497959740769,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        43,
+        65,
+        0
+      ]
+    },
+    {
+      "file": "A2-lid-03.stl",
+      "measured_xyz_mm": [
+        23.0,
+        90.0,
+        20.0
+      ],
+      "expected_xyz_mm": [
+        23,
+        90,
+        20
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 220,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 5387.648625977559,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        76,
+        65,
+        0
+      ]
+    },
+    {
+      "file": "A3-lid-02.stl",
+      "measured_xyz_mm": [
+        23.0,
+        90.0,
+        20.0
+      ],
+      "expected_xyz_mm": [
+        23,
+        90,
+        20
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 236,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 5372.798975594578,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        109,
+        65,
+        0
+      ]
+    },
+    {
+      "file": "B1-board-foot.stl",
+      "measured_xyz_mm": [
+        21.0,
+        10.0,
+        11.699999809265137
+      ],
+      "expected_xyz_mm": [
+        21,
+        10,
+        11.7
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 574,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 1268.5346148262959,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        10,
+        32,
+        0
+      ]
+    },
+    {
+      "file": "B2-esp-foot.stl",
+      "measured_xyz_mm": [
+        12.0,
+        12.0,
+        5.800000190734863
+      ],
+      "expected_xyz_mm": [
+        12,
+        12,
+        5.8
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 402,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 397.1146375802516,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        39,
+        32,
+        0
+      ]
+    },
+    {
+      "file": "B3-board.stl",
+      "measured_xyz_mm": [
+        10.0,
+        10.0,
+        3.799999952316284
+      ],
+      "expected_xyz_mm": [
+        10,
+        10,
+        3.8
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 144,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 343.6741760095421,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        60,
+        32,
+        0
+      ]
+    },
+    {
+      "file": "B4-esp.stl",
+      "measured_xyz_mm": [
+        10.0,
+        10.0,
+        3.200000047683716
+      ],
+      "expected_xyz_mm": [
+        10,
+        10,
+        3.2
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 144,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 289.4098403732456,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        78,
+        32,
+        0
+      ]
+    },
+    {
+      "file": "C1-DIN.stl",
+      "measured_xyz_mm": [
+        33.04999923706055,
+        34.20000076293945,
+        3.5999999046325684
+      ],
+      "expected_xyz_mm": [
+        33.05,
+        34.2,
+        3.6
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 606,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 2949.8560869172948,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        99,
+        15,
+        0
+      ]
+    },
+    {
+      "file": "C2-USB.stl",
+      "measured_xyz_mm": [
+        32.0,
+        9.0,
+        15.0
+      ],
+      "expected_xyz_mm": [
+        32,
+        9,
+        15
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 102,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 805.0400051450732,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        140,
+        32,
+        0
+      ]
+    }
+  ],
+  "opening": {
+    "4": [],
+    "3": [],
+    "2": []
+  },
+  "stroke_0": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0,
+    3.1,
+    3.2,
+    3.3,
+    3.4,
+    3.5,
+    3.6,
+    3.7,
+    3.8,
+    3.9,
+    4.0,
+    4.1,
+    4.2,
+    4.3,
+    4.4,
+    4.5,
+    4.6,
+    4.7,
+    4.8,
+    4.9,
+    5.0,
+    5.1,
+    5.2,
+    5.3,
+    5.4,
+    5.5,
+    5.6,
+    5.7,
+    5.8,
+    5.9,
+    6.0,
+    6.1,
+    6.2,
+    6.3,
+    6.4,
+    6.5,
+    6.6,
+    6.7,
+    6.8,
+    6.9,
+    7.0,
+    7.1,
+    7.2,
+    7.3,
+    7.4,
+    7.5,
+    7.6,
+    7.7,
+    7.8,
+    7.9,
+    8.0,
+    8.1,
+    8.2,
+    8.3,
+    8.4,
+    8.5,
+    8.6,
+    8.7,
+    8.8,
+    8.9,
+    9.0,
+    9.1,
+    9.2,
+    9.3,
+    9.4,
+    9.5,
+    9.6,
+    9.7,
+    9.8,
+    9.9,
+    10.0,
+    10.1,
+    10.2,
+    10.3,
+    10.4,
+    10.5,
+    10.6,
+    10.7,
+    10.8,
+    10.9
+  ],
+  "stroke_0.8": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    5.6,
+    5.7,
+    5.8,
+    5.9,
+    6.0,
+    6.1,
+    6.2,
+    6.3,
+    6.4,
+    6.5,
+    6.6,
+    6.7,
+    6.8,
+    6.9,
+    7.0,
+    7.1,
+    7.2,
+    7.3,
+    7.4,
+    7.5,
+    7.6,
+    7.7,
+    7.8,
+    7.9,
+    8.0,
+    8.1,
+    8.2,
+    8.3,
+    8.4,
+    8.5,
+    8.6,
+    8.7,
+    8.8,
+    8.9,
+    9.0,
+    9.1,
+    9.2,
+    9.3,
+    9.4,
+    9.5,
+    9.6,
+    9.7
+  ],
+  "stroke_1.2": [
+    2.0,
+    2.1,
+    2.2
+  ],
+  "stroke_1.5": [],
+  "stroke_1.75": []
+}
