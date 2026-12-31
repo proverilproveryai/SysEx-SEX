@@ -1,0 +1,340 @@
+{
+  "source": "SysEx-SEX-R6.skp",
+  "printed": false,
+  "sliced": false,
+  "cad": {
+    "Hold-F": 631.0207077136776,
+    "Hold-R": 631.0206638166364,
+    "Tray": 56798.999473453456,
+    "Lid": 22924.988629897274,
+    "DIN-panel": 7304.172336529361,
+    "Clamp-L": 1375.6573390499605,
+    "Clamp-R": 1375.657321017607
+  },
+  "files": [
+    {
+      "file": "Tray.stl",
+      "measured_xyz_mm": [
+        122.0,
+        90.0,
+        35.599998474121094
+      ],
+      "expected_xyz_mm": [
+        122,
+        90,
+        35.6
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 3610,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 56798.99947345344,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        29,
+        45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Lid.stl",
+      "measured_xyz_mm": [
+        122.0,
+        90.0,
+        20.0
+      ],
+      "expected_xyz_mm": [
+        122,
+        90,
+        20
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 5764,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 22924.984644410095,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        29,
+        74,
+        0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "DIN-panel.stl",
+      "measured_xyz_mm": [
+        80.0,
+        33.04999923706055,
+        3.5999999046325684
+      ],
+      "expected_xyz_mm": [
+        80,
+        33.05,
+        3.6
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 1240,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 7304.17207819715,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        10,
+        18,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        90
+      ]
+    },
+    {
+      "file": "Hold-F.stl",
+      "measured_xyz_mm": [
+        19.400001525878906,
+        9.59999942779541,
+        3.8000001907348633
+      ],
+      "expected_xyz_mm": [
+        19.4,
+        9.6,
+        3.8
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 404,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 631.0206940616222,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        96,
+        18,
+        0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Hold-R.stl",
+      "measured_xyz_mm": [
+        19.400001525878906,
+        9.599998474121094,
+        3.8000001907348633
+      ],
+      "expected_xyz_mm": [
+        19.4,
+        9.6,
+        3.8
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 404,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 631.0206638166363,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        96,
+        37,
+        0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Clamp-L.stl",
+      "measured_xyz_mm": [
+        11.579994201660156,
+        35.0,
+        9.199999809265137
+      ],
+      "expected_xyz_mm": [
+        11.58,
+        35,
+        9.2
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 452,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 1375.6573328253835,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        127,
+        18,
+        0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Clamp-R.stl",
+      "measured_xyz_mm": [
+        11.579994201660156,
+        35.0,
+        9.199999809265137
+      ],
+      "expected_xyz_mm": [
+        11.58,
+        35,
+        9.2
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 452,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 1375.6573147930183,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        150,
+        18,
+        0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "DIN-fit.stl",
+      "measured_xyz_mm": [
+        33.04999923706055,
+        34.20000076293945,
+        3.5999999046325684
+      ],
+      "expected_xyz_mm": [
+        33.05,
+        34.2,
+        3.6
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 620,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 3114.693307280075,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        45,
+        55,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "file": "USB-fit.stl",
+      "measured_xyz_mm": [
+        32.0,
+        10.0,
+        20.0
+      ],
+      "expected_xyz_mm": [
+        32,
+        10,
+        20
+      ],
+      "tolerance_mm": 0.01,
+      "faces": 106,
+      "checks": {
+        "boundary_edges": 0,
+        "overused_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "consistent_winding": true,
+        "shells": 1,
+        "signed_volume_mm3": 1011.0719891128559,
+        "within_size_tolerance": true
+      },
+      "problems": [],
+      "origin_mm": [
+        93,
+        55,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
